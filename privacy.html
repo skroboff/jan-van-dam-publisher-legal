@@ -126,12 +126,12 @@
     <h1>Jan Van Dam Publisher &mdash; Privacy Policy</h1>
   </div>
   <div class="meta">
-    <span>Effective&nbsp;31&nbsp;Aug&nbsp;2026</span>
+    <span>Effective&nbsp;29&nbsp;Nov&nbsp;2026</span>
     <span>Applies to: TikTok, Instagram &amp; YouTube integrations</span>
   </div>
 
   <div class="callout">
-    <p>Jan Van Dam Publisher is a single-purpose internal tool: it publishes pre-produced short-form video news clips to a small set of social accounts that its operator personally owns and has explicitly connected. It is not a public app, does not accept sign-ups, and does not collect data from anyone other than the connected account owner.</p>
+    <p>Jan Van Dam Publisher is a single-purpose internal tool: it publishes pre-produced short-form video news clips to a small set of social accounts that its operator personally owns and has explicitly connected. It is not a public app and does not accept sign-ups. Since 29 Nov 2026 it also answers people who comment a keyword under the operator's Instagram posts or write to the operator's Instagram accounts, and sends them a free guide (see below).</p>
   </div>
 
   <section>
@@ -145,12 +145,14 @@
       <li><strong>Basic profile info</strong> (via the <code>user.info.basic</code> scope) &mdash; open ID, display name, and avatar, used only to confirm which account is connected.</li>
       <li><strong>Video publishing permission</strong> (via the <code>video.upload</code> scope) &mdash; used solely to upload the video files the operator provides.</li>
     </ul>
-    <p>We do not access followers, direct messages, watch history, analytics, or any data beyond what is listed above.</p>
+    <li><strong>Instagram comments and messages</strong> (Instagram API: comments, messages and user profile) on the operator's own Instagram accounts only: the text and id of comments under the operator's posts, the messages people send to these accounts, the sender's Instagram-scoped id and username, and whether the sender follows the account. This is used only to reply to people who comment a keyword or write first, and to send them the requested free guide.</li>
+    </ul>
+    <p>We do not access follower lists, watch history or analytics of other people, and we never message anyone who has not commented a keyword or written to the account first.</p>
   </section>
 
   <section>
     <h2>Information we do not collect</h2>
-    <p>The tool has no user accounts, no sign-up form, no analytics tracking, and no advertising integration. It never sees or stores information about anyone who later views the published content.</p>
+    <p>The tool has no user accounts, no sign-up form, no analytics tracking, and no advertising integration. It does not see who views the published content. Data is never sold, shared with third parties or used for advertising.</p>
   </section>
 
   <section>
@@ -159,8 +161,9 @@
   </section>
 
   <section>
-    <h2>Data retention &amp; deletion</h2>
-    <p>No personal data is retained beyond the access token itself. Revoking the app's permission on the platform side removes our ability to access the account; the operator can additionally delete the stored token directly.</p>
+    <h2 id="data-deletion">Data retention &amp; deletion</h2>
+    <p>For the comment and message replies we keep only the comment id, the Instagram-scoped user id and the date of our last reply, so that nobody is messaged twice; these records are deleted automatically after 30 days. To have your data deleted right away, write "delete my data" in a message to the account or email the address below; it is removed within 7 days.</p>
+    <p>No other personal data is retained beyond the access token itself. Revoking the app's permission on the platform side removes our ability to access the account; the operator can additionally delete the stored token directly.</p>
   </section>
 
   <section>
